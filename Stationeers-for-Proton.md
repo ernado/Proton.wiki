@@ -1,3 +1,7 @@
+Some useful snippets to make Proton and Stationeers running.
+
+Assumes that proton source is in `~/proton` and compiled to `mybuild` sub-directory.
+
 ### Fix for fonts
 ```bash
 export WINEPREFIX=~/.local/share/Steam/steamapps/compatdata/544550/pfx 
@@ -6,12 +10,13 @@ export WINEPATH=~/.local/share/Steam/compatibilitytools.d/proton-localbuild/
 winetricks corefonts
 ```
 
-## Patch for mouse from AmandaC
+### Patch for mouse from AmandaC
 ```bash
+cd ~/proton/wine
 curl -s https://gitlab.darkdna.net/snippets/64/raw | git apply -v --index
 ```
 
-## Fix for self-compiled proton 
+### Fix for self-compiled proton 
 The missing tag.gz and version file.
 ```bash
 cd ~/proton/mybuild/dist/dist
