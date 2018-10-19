@@ -17,7 +17,7 @@ curl -s https://gitlab.darkdna.net/snippets/64/raw | git apply -v --index
 ```
 
 ### Fix for self-compiled proton 
-The missing tag.gz and version file.
+The missing tag.gz and version file _(seems like that fix is not needed anymore)_
 ```bash
 cd ~/proton/mybuild/dist/dist
 tar -cvzf ~/.local/share/Steam/compatibilitytools.d/proton-localbuild/proton_dist.tar.gz .
